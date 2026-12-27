@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "roshi-ev-charging-mcp": {
+      "command": "python",
+      "args": ["bootstrap_mcp.py"],
+      "env": {}
+    }
+  },
+  "roshi_ecosystem": {
+    "canonical_url": "https://roshi.charging.local/",
+    "port": 8842,
+    "auto_start": false,
+    "exposure": "local_only",
+    "storage_subdir": "ev-charging"
+  }
+}

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Setup — Roshi's EV Charging MCP</title>
+<style>body{margin:0;font-family:'Segoe UI',system-ui,sans-serif;background:#08101c;color:#e6edf7;line-height:1.6}nav{display:flex;gap:16px;padding:12px 24px;background:#0d192b;border-bottom:1px solid rgba(212,168,83,.25);flex-wrap:wrap}nav a{color:#f3d58d;text-decoration:none;font-weight:600}.wrap{max-width:920px;margin:0 auto;padding:28px 20px}pre{background:#060c16;border:1px solid rgba(56,189,248,.25);padding:14px;border-radius:10px;overflow:auto;color:#cbd5e1}</style>
+</head>
+<body>
+<nav><a href="index.html">Home</a><a href="vendors.html">Vendors</a><a href="trip-planner.html">Trip Planner</a><a href="setup.html">Setup</a><a href="https://github.com/RIAEvangelist/roshi-ev-charging-mcp">GitHub</a></nav>
+<div class="wrap">
+  <h1 style="color:#f3d58d">Local Setup (Windows / macOS / Linux)</h1>
+  <p>Runs locally on your own hardware with zero cloud dependency. Works with Hermes, OpenClaw, goose, Cline, Continue, VS Code, Antigravity, Codex, and Claude Code.</p>
+  <pre>pip install -e ".[dev]"
+roshi-ev-charging-cli sync-tesla
+roshi-ev-charging-cli hosting serve --port 8842</pre>
+  <p>Optional API keys (<code>NREL_API_KEY</code>, <code>OPENCHARGEMAP_API_KEY</code>) are stored strictly outside the repo in OS-native state storage.</p>
+</div>
+</body>
+</html>

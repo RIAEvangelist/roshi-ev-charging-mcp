@@ -1,0 +1,10 @@
+{
+  "name": "roshi-ev-charging-mcp-local",
+  "plugins": [
+    {
+      "name": "roshi-ev-charging-mcp",
+      "source": "./",
+      "description": "100% local-first unified EV charging MCP with strict Tesla Open-to-NACS / Magic Dock filtering, offline dead-zone FTS5 vault, and cold-weather EV Trip Planner foundation."
+    }
+  ]
+}

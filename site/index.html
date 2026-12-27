@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Roshi's EV Charging MCP — Local-First EV Fast-Charging &amp; Trip Planner</title>
+<style>
+body{margin:0;font-family:'Segoe UI',system-ui,sans-serif;background:#08101c;color:#e6edf7;line-height:1.6}
+nav{display:flex;gap:16px;align-items:center;padding:12px 24px;background:#0d192b;border-bottom:1px solid rgba(212,168,83,.25);flex-wrap:wrap}
+nav a{color:#f3d58d;text-decoration:none;font-weight:600;font-size:14px}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px}
+.hero img{width:100%;height:auto;border-radius:14px;border:1px solid rgba(212,168,83,.3)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.card{background:#101f35;border:1px solid rgba(56,189,248,.25);border-radius:12px;padding:16px}
+.card h3{margin:0 0 6px;color:#f3d58d;font-size:16px}
+code{background:#060c16;padding:2px 6px;border-radius:6px;color:#7dd3fc}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="vendors.html">Vendors</a>
+  <a href="trip-planner.html">Trip Planner</a>
+  <a href="setup.html">Setup</a>
+  <a href="https://github.com/RIAEvangelist/roshi-ev-charging-mcp">GitHub</a>
+</nav>
+<div class="wrap">
+  <div class="hero"><img src="assets/roshi-ev-charging-mcp-header.png" alt="Roshi's EV Charging MCP" /></div>
+  <h1 style="color:#f3d58d">Roshi's EV Charging MCP</h1>
+  <p>100% local-first unified EV charging MCP server, offline SQLite FTS5 dead-zone vault, cold-weather 2025 VW ID. Buzz range engine, and Studio Dashboard (<code>https://roshi.charging.local/</code>). Runs strictly on your own machine or device — never a cloud SaaS. First-class across Hermes, Antigravity, Codex, Claude Code, VS Code, and CLI scripts.</p>
+  <div class="cards">
+    <div class="card"><h3>Tesla NACS Accuracy</h3><p>Separates Open-to-NACS V3/V4 &amp; Magic Dock from Tesla-only V2/V3 sites — plus V3 short-cable vs V4 long-cable guidance.</p></div>
+    <div class="card"><h3>Corridor Queries</h3><p>Find Buzz-compatible chargers ~100 miles ahead along your active polyline or interstate heading.</p></div>
+    <div class="card"><h3>Offline Dead-Zone Vault</h3><p>Prefetch interstate routes into local SQLite FTS5 so rural stretches stay searchable with zero signal.</p></div>
+    <div class="card"><h3>Winter Trip Planner</h3><p>Models 27°F winter highway mi/kWh, 10–80% charge curves, amenities, reliability heuristics, and backup stops.</p></div>
+  </div>
+</div>
+</body>
+</html>

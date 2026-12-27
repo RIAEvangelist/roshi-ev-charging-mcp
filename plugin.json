@@ -1,0 +1,33 @@
+{
+  "name": "roshi-ev-charging-mcp",
+  "displayName": "Roshi's EV Charging MCP",
+  "version": "0.1.0",
+  "description": "100% local-first unified EV charging MCP — modular connectors (Tesla Open-to-NACS / VW / Magic Dock vs Tesla-only, Electrify America, EVgo / Pilot Flying J / GM Energy, ChargePoint, IONNA, Rivian, NREL AFDC, OpenChargeMap), route-corridor distance queries, SQLite FTS5 dead-zone vault, cold-weather EV Trip Planner foundation, CLI, and Studio dashboard.",
+  "author": {
+    "name": "RIAEvangelist (Roshi)",
+    "url": "https://github.com/RIAEvangelist"
+  },
+  "homepage": "https://riaevangelist.github.io/roshi-ev-charging-mcp/",
+  "repository": "https://github.com/RIAEvangelist/roshi-ev-charging-mcp",
+  "logo": "assets/logo.png",
+  "daemon": {
+    "port": 8842,
+    "hostname": "roshi.charging.local",
+    "health_path": "/api/v1/health",
+    "args": [
+      "-m",
+      "ev_charging_mcp.cli",
+      "hosting",
+      "serve",
+      "--port",
+      "8842"
+    ]
+  },
+  "suggestedPrompts": [
+    "Sync Tesla Superchargers and show Open-to-NACS / Magic Dock vs Tesla-only counts",
+    "What VW ID. Buzz-compatible chargers are in about 100 miles along our route?",
+    "Estimate my 2025 VW ID. Buzz highway range at 70 mph in 27°F winter weather",
+    "Plan a multi-stop winter trip from Albuquerque, NM to Flagstaff, AZ with restroom and coffee stops",
+    "Open Roshi's EV Charging Studio at https://roshi.charging.local/"
+  ]
+}

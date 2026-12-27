@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RIAEvangelist/roshi-ev-charging-mcp",
+  "description": "100% local-first unified EV charging MCP — Tesla Open-to-NACS / Magic Dock vs Tesla-only filtering, Electrify America, EVgo / Pilot Flying J, ChargePoint, IONNA, Rivian, NREL AFDC, OpenChargeMap, route-corridor distance queries, SQLite FTS5 dead-zone vault, cold-weather EV Trip Planner foundation, and Studio dashboard.",
+  "repository": {
+    "url": "https://github.com/RIAEvangelist/roshi-ev-charging-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "roshi-ev-charging-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

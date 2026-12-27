@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roshi-ev-charging-mcp"
+version = "0.1.0"
+description = "Roshi's EV Charging MCP — 100% local-first multi-vendor EV DC fast-charging MCP with strict Tesla Open-to-NACS/Magic Dock vs Tesla-only filtering, route-corridor distance queries, SQLite FTS5 dead-zone vault, cold-weather 2025 VW ID. Buzz Trip Planner foundation, CLI, and Studio dashboard."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+    { name = "RIAEvangelist (Roshi)" },
+]
+keywords = [
+    "ev",
+    "ev-charging",
+    "tesla-supercharger",
+    "nacs",
+    "magic-dock",
+    "electrify-america",
+    "evgo",
+    "chargepoint",
+    "ionna",
+    "rivian",
+    "vw-id-buzz",
+    "trip-planner",
+    "offline-vault",
+    "fts5",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "hermes",
+    "antigravity",
+    "claude",
+    "codex",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "mcp>=1.6.0,<2",
+    "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+icons = ["pillow>=10.0.0"]
+
+[project.urls]
+Homepage = "https://riaevangelist.github.io/roshi-ev-charging-mcp/"
+Documentation = "https://riaevangelist.github.io/roshi-ev-charging-mcp/"
+Repository = "https://github.com/RIAEvangelist/roshi-ev-charging-mcp"
+Issues = "https://github.com/RIAEvangelist/roshi-ev-charging-mcp/issues"
+
+[project.scripts]
+roshi-ev-charging-mcp = "ev_charging_mcp.server:main"
+roshi-ev-charging-cli = "ev_charging_mcp.cli:main"
+
+[tool.setuptools]
+py-modules = ["compat", "storage", "server"]
+
+[tool.setuptools.packages.find]
+include = ["ev_charging_mcp*", "connectors*"]

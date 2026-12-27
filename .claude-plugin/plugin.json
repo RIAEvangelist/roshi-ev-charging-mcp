@@ -1,0 +1,13 @@
+{
+  "name": "roshi-ev-charging-mcp",
+  "version": "0.1.0",
+  "description": "100% local-first unified EV charging MCP with Tesla Open-to-NACS / Magic Dock vs Tesla-only filtering, modular per-vendor connectors, route-corridor distance queries, SQLite FTS5 dead-zone vault, cold-weather EV Trip Planner foundation, and Studio dashboard.",
+  "author": {
+    "name": "RIAEvangelist (Roshi)",
+    "url": "https://github.com/RIAEvangelist"
+  },
+  "homepage": "https://riaevangelist.github.io/roshi-ev-charging-mcp/",
+  "repository": "https://github.com/RIAEvangelist/roshi-ev-charging-mcp",
+  "license": "MIT",
+  "mcpServers": "./.claude-plugin/mcp.json"
+}
