@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Vendor Connectors — Roshi's EV Charging MCP</title>
+<style>body{margin:0;font-family:'Segoe UI',system-ui,sans-serif;background:#08101c;color:#e6edf7;line-height:1.6}nav{display:flex;gap:16px;padding:12px 24px;background:#0d192b;border-bottom:1px solid rgba(212,168,83,.25);flex-wrap:wrap}nav a{color:#f3d58d;text-decoration:none;font-weight:600}.wrap{max-width:920px;margin:0 auto;padding:28px 20px}li{margin-bottom:8px}</style>
+</head>
+<body>
+<nav><a href="index.html">Home</a><a href="vendors.html">Vendors</a><a href="trip-planner.html">Trip Planner</a><a href="setup.html">Setup</a><a href="https://github.com/RIAEvangelist/roshi-ev-charging-mcp">GitHub</a></nav>
+<div class="wrap">
+  <h1 style="color:#f3d58d">Modular Per-Vendor Connectors</h1>
+  <ul>
+    <li><strong>Tesla Supercharger</strong> — <code>supercharge.info</code> 24h cache separating Open-to-NACS V3/V4, Magic Dock, and Tesla-only V2/V3 sites, with V3/V4 cable-reach notes.</li>
+    <li><strong>Electrify America</strong> — 150/350 kW CCS1 metadata with VW Plug &amp; Charge / plan eligibility hints.</li>
+    <li><strong>EVgo + Pilot Flying J / GM Energy</strong> — Travel-center 350 kW pull-through canopies with 24h amenities metadata.</li>
+    <li><strong>ChargePoint</strong> — Express / Express Plus DC fast chargers &amp; Omni Port NACS detection.</li>
+    <li><strong>IONNA</strong> — 400 kW highway Rechargeries with native CCS1 + NACS cables.</li>
+    <li><strong>Rivian Adventure Network (RAN)</strong> — Open-to-all vs Rivian-only site filtering.</li>
+    <li><strong>NREL AFDC + Overpass OSM</strong> — Federal DC fast registry with cached SQLite + OSM fallback.</li>
+    <li><strong>OpenChargeMap v3</strong> — Optional API-key community EV registry with honest status reporting.</li>
+  </ul>
+  <p>Optional read-only <strong>TWiN's Bridge</strong> account hooks cover EA, EVgo, ChargePoint, Tesla, and PlugShare without storing passwords or cookies.</p>
+</div>
+</body>
+</html>
